@@ -1,0 +1,29 @@
+<html>
+<head>
+<style>
+body{
+background-color: aliceblue;}
+b{
+text-size: 60px;
+color: blue;}
+.container{
+display: flex;
+align: center;
+gap: 20px;}
+<style>
+<head>
+<body>
+<b><center>My favorite things!💝<center></b>
+<marquee>I like fruits that are tasty! they are refreshing<marquee>
+<div class=".container>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe3JpfGrAVZ0iwzcUoXM7J_b-PLiCAWhJyKh8f-QZFWg&s=10"> Passion fruit😋
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWIezy-LqXvzVLLJgS6TivUQMtiEPRRxOvt8LlOMds2g&s=10">watermelon 🍉
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgwLx6i9oviWraQswY0IKTXR5lRAI0WRGu1yVCApfHGg&s=10">apple 🍎
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18SOzf6bAprt7deaR0EekO4Rbjf1VN8wl_5CVu7D99A&s=10">strawberry 🍓
+<div>
+<body>
+<html>
+
+
+
+
